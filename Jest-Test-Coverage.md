@@ -1,0 +1,35 @@
+# Jest Test Coverage Configuration
+
+In `jest.config.json`:
+
+```json
+{
+  "setupFiles": [
+    "<rootDir>/src/setupTests.js"
+  ],
+  "testRegex": "/*.test.js$",
+  "collectCoverage": true,
+  "coverageReporters": [
+    "lcov"
+  ],
+  "coverageDirectory": "test-coverage",
+  "coverageThreshold": {
+    "global": {
+      "branches": 0,
+      "functions": 0,
+      "lines": 0,
+      "statements": 0
+    }
+  },
+  "moduleDirectories": [
+    "node_modules",
+    "src"
+  ]
+}
+```
+
+To get coverage report:
+
+```shell
+npm run test -- --coverage --watchAll=false
+```
